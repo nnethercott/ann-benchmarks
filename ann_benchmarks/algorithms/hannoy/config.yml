@@ -1,0 +1,17 @@
+float:
+  any:
+  - base_args: ['@metric']
+    constructor: Hannoy
+    disabled: false
+    docker_tag: ann-benchmarks-hannoy
+    module: ann_benchmarks.algorithms.hannoy
+    name: hannoy
+    run_groups:
+      default:
+        args: [
+          # [ 8, 16, 24, 32, 40, 48, 64, 72 ], #m
+          [ 64, 128 ], #ef_construct
+        ]
+        query_args: [
+          [8, 16, 128], #hnsw_ef
+        ]
