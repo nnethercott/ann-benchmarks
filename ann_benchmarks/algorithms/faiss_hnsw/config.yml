@@ -39,7 +39,7 @@ float:
         arg_groups: [{M: 8, efConstruction: 500}]
         args: {}
         query_args: [[10, 20, 40, 80, 120, 200, 400, 600, 800]]
-      M-96:
-        arg_groups: [{M: 96, efConstruction: 500}]
-        args: {}
-        query_args: [[10, 20, 40, 80, 120, 200, 400, 600, 800]]
+      # M-96:
+      #   arg_groups: [{M: 96, efConstruction: 500}]
+      #   args: {}
+      #   query_args: [[10, 20, 40, 80, 120, 200, 400, 600, 800]]
